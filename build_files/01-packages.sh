@@ -39,3 +39,6 @@ dnf5 install -y \
   neovim \
   tmux \
   zsh
+
+echo "Adding Regulus OS just recipes"
+echo "import \"/usr/share/regulus-os/just/regulus.just\"" >>/usr/share/ublue-os/just/60-custom.just
