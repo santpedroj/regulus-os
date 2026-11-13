@@ -6,7 +6,10 @@ set -ouex pipefail
 cp -avf "/ctx/system_files"/. /
 
 ## Install packages
-dnf5 install -y tmux
+dnf5 install -y \
+  neovim \
+  tmux \
+  git
 
 systemctl enable podman.socket
 
