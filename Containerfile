@@ -5,7 +5,7 @@ COPY system_files /system_files
 
 # Base Image & Nvidia Modules
 FROM ghcr.io/ublue-os/akmods-nvidia-open:main-45 AS nvidia-akmods
-FROM ghcr.io/ublue-os/silverblue-main:45
+FROM ghcr.io/ublue-os/kinoite-main:45
 
 ## Uncomment the following line if one desires to make /opt immutable and be able to be used
 ## by the package manager.

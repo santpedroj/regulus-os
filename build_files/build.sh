@@ -14,7 +14,7 @@ dnf5 install -y \
 systemctl enable podman.socket
 
 # Install Nvidia drivers & rebuild initframs
-IMAGE_NAME=silverblue /tmp/akmods-rpms/ublue-os/nvidia-install.sh
+IMAGE_NAME=kinoite /tmp/akmods-rpms/ublue-os/nvidia-install.sh
 
 KERNEL_VERSION="$(rpm -q --queryformat='%{VERSION}-%{RELEASE}.%{ARCH}' kernel-core)"
 export DRACUT_NO_XATTR=1
