@@ -3,9 +3,8 @@ FROM scratch AS ctx
 COPY build_files /
 COPY system_files /system_files
 
-# Base Image & Nvidia Modules
-FROM ghcr.io/ublue-os/akmods-nvidia-open:main-45 AS nvidia-akmods
-FROM ghcr.io/ublue-os/kinoite-main:45
+# Base Image
+ FROM ghcr.io/ublue-os/bazzite-gnome-nvidia-open:stable
 
 ## Uncomment the following line if one desires to make /opt immutable and be able to be used
 ## by the package manager.
@@ -19,8 +18,7 @@ RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
     --mount=type=cache,dst=/var/cache \
     --mount=type=cache,dst=/var/log \
     --mount=type=tmpfs,dst=/tmp \
-    --mount=type=bind,from=nvidia-akmods,source=/rpms,target=/tmp/akmods-rpms \
-    bash /ctx/build.sh && \
+    /ctx/build.sh
 
 ### LINTING
 ## Verify final image and contents are correct.
