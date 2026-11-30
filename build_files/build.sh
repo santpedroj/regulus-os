@@ -21,4 +21,8 @@ dnf5 install -y \
 echo "Adding Regulus OS just recipes"
 echo "import \"/usr/share/regulus-os/just/regulus.just\"" >>/usr/share/ublue-os/just/60-custom.just
 
+# Tweak Gnome Keyboard Delay
+gsettings set org.gnome.desktop.peripherals.keyboard repeat-interval 25
+gsettings set org.gnome.desktop.peripherals.keyboard delay 200
+
 systemctl enable podman.socket
