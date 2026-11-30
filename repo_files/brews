@@ -25,4 +25,7 @@ wl-clipboard
 yazi
 yt-dlp
 zoxide
+zsh-autosuggestions
+zsh-history-substring-search
 zsh-patina
+zsh-vi-mode
