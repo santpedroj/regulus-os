@@ -31,6 +31,7 @@ dnf5 install -y \
 # General packages
 dnf5 install -y \
   brave-origin \
+  copyq \
   kitty
 
 # Terra packages
