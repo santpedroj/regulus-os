@@ -1,5 +1,6 @@
 [org/gnome/desktop/wm/keybindings]
 close=['<Super>q']
+maximize=['<Super>m']
 
 move-to-workspace-1=['<Shift><Super>1']
 move-to-workspace-2=['<Shift><Super>2']
@@ -22,3 +23,5 @@ switch-to-application-1=@as []
 switch-to-application-2=@as []
 switch-to-application-3=@as []
 switch-to-application-4=@as []
+toggle-message-tray=['<Super>a']
+toggle-application-view=[]
